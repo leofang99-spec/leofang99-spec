@@ -1,16 +1,29 @@
-## Hi there 👋
+# 方鴻霖｜Leo Fang
 
-<!--
-**leofang99-spec/leofang99-spec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+20 年 FPC／PCB 研發與製造管理背景。現在做供應鏈居間、木包裝報價與消防器材代理，習慣把技術問題換算成金額、成本與交期。
 
-Here are some ideas to get you started:
+## 現在在做的事
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **木包裝報價**：整包木箱、紙箱、模組款的成本拆解與對外報價，BOM 明細、材料用量、人工輔材、管理費與毛利結構一次算清
+- **供應鏈居間**：碳化矽圓棒研磨、柔性電路板藥水、不鏽鋼精密加工等品項的供需對接
+- **消防器材代理**：常州港德科技消防器材代理，含出口台灣報關流程
+- **台股紀律**：保守型配置，只在意價格是否到位，不追高、不做短線
+
+## 過去的累積
+
+- 20 年 FPC／PCB 產業經驗，涵蓋研發、製程與管理
+- 熟悉從打樣、量產到成本結構的完整鏈路
+
+## 這個帳號放什麼
+
+工具與自動化腳本，多數是為了解決自己工作上的重複動作：
+
+- 台股盤後監控與價位觸發提示
+- 報價與成本計算、文件產出
+- macOS／Android TV 等裝置的本地部署與維護
+
+## 聯絡
+
+合作、詢價或居間對接，在任一 repo 開 issue 即可。
+
+> 本帳號內容為個人紀錄與工具分享，不構成投資建議。
